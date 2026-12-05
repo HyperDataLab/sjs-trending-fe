@@ -76,3 +76,6 @@ specs/
 .memory/
 .ai/
 .cache/
+# Wrangler local state
+.wrangler/
+.dev.vars
