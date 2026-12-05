@@ -14,3 +14,10 @@ The React Compiler is not enabled on this template because of its impact on dev 
 ## Expanding the ESLint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+## Deploy to Cloudflare Workers
+
+`trending.hyperdatalab.org` is served as Cloudflare Workers static assets (Worker `hyperdatalab-trending`, config in `wrangler.jsonc`, SPA fallback via `not_found_handling`). Public build values live in `.env.production`.
+
+- `npm run deploy`: build and deploy (`npx wrangler login` first).
+- `npm run preview`: build and serve locally with Wrangler.
